@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Nunito"; font-weight: 800; src: url("assets/nunito-latin-800-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Nunito"; font-weight: 900; src: url("assets/nunito-latin-900-normal.woff2") format("woff2"); }
+      :root { --a: #6c3bff; --b: #2d7bff; --ink: #ffffff; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--a); }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden;
+        background: linear-gradient(160deg, #6c3bff 0%, #4a5cff 50%, #2d7bff 100%);
+        font-family: "Nunito", "Noto Color Emoji", sans-serif; color: var(--ink); }
+      .ring { position: absolute; left: 50%; top: 46%; width: 1500px; height: 1500px; margin: -750px 0 0 -750px; opacity: 0.16; }
+      .bar { position: absolute; left: 70px; right: 70px; top: 70px; height: 12px; border-radius: 6px; background: rgba(255,255,255,0.22); overflow: hidden; }
+      .bar i { display: block; height: 100%; width: 100%; background: #fff; transform-origin: left center; border-radius: 6px; }
+      .brand { position: absolute; top: 110px; left: 0; right: 0; text-align: center; font-weight: 900; font-size: 40px; letter-spacing: 0.04em; opacity: 0.85; }
+      .scene { position: absolute; inset: 0; }
+      .center { position: absolute; left: 80px; right: 140px; top: 260px; bottom: 360px;
+        display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 48px; text-align: center; }
+      .hook-title { font-size: 128px; font-weight: 900; line-height: 1.02; letter-spacing: -0.02em; text-shadow: 0 10px 40px rgba(0,0,0,0.25); }
+      .hook-sub { font-size: 76px; font-weight: 800; background: #fff; color: #4a3cff; padding: 18px 44px; border-radius: 999px; }
+      .big-emoji { font-size: 230px; line-height: 1; font-family: "Noto Color Emoji", sans-serif; }
+      .body { font-size: 84px; font-weight: 900; line-height: 1.1; text-shadow: 0 8px 30px rgba(0,0,0,0.2); }
+      .pill { font-size: 52px; font-weight: 900; letter-spacing: 0.12em; background: rgba(255,255,255,0.18);
+        border: 4px solid #fff; padding: 14px 40px; border-radius: 999px; }
+      .chat { width: 820px; background: #fff; color: #1d1b3a; border-radius: 48px; padding: 40px 44px 52px;
+        box-shadow: 0 30px 80px rgba(20,10,80,0.35); text-align: left; }
+      .chat-head { font-size: 34px; font-weight: 900; color: #6c3bff; margin-bottom: 26px; }
+      .bubble { font-size: 58px; font-weight: 800; line-height: 1.2; background: #efeaff; border-radius: 34px; padding: 30px 34px; }
+      .caret { color: #6c3bff; }
+      .res-title { font-size: 76px; font-weight: 900; line-height: 1.1; }
+      .cards { display: flex; flex-direction: column; gap: 30px; width: 860px; }
+      .card { font-size: 56px; font-weight: 800; background: #fff; color: #1d1b3a; border-radius: 36px; padding: 32px 40px; text-align: left;
+        box-shadow: 0 20px 50px rgba(20,10,80,0.3); }
+      .logo { width: 380px; height: 380px; border-radius: 50%; border: 8px solid rgba(255,255,255,0.85);
+        display: flex; flex-direction: column; align-items: center; justify-content: center; background: rgba(255,255,255,0.08); }
+      .l30 { font-size: 170px; font-weight: 900; line-height: 0.9; }
+      .lia { font-size: 84px; font-weight: 900; line-height: 1; }
+      .follow { font-size: 60px; font-weight: 900; background: #fff; color: #4a3cff; padding: 22px 70px; border-radius: 999px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="{{TOTAL}}" data-width="1080" data-height="1920">
+      <svg class="ring" viewBox="0 0 200 200">
+        <circle cx="100" cy="100" r="92" fill="none" stroke="#fff" stroke-width="1.2" />
+        <g stroke="#fff" stroke-width="1.6" stroke-linecap="round">
+          <line x1="100" y1="12" x2="100" y2="22" /><line x1="100" y1="178" x2="100" y2="188" />
+          <line x1="12" y1="100" x2="22" y2="100" /><line x1="178" y1="100" x2="188" y2="100" />
+          <line x1="37.8" y1="37.8" x2="44.9" y2="44.9" /><line x1="162.2" y1="37.8" x2="155.1" y2="44.9" />
+          <line x1="37.8" y1="162.2" x2="44.9" y2="155.1" /><line x1="162.2" y1="162.2" x2="155.1" y2="155.1" />
+        </g>
+      </svg>
+      <div class="bar"><i id="prog"></i></div>
+      <div class="brand">30 SEGUNDOS DE IA</div>
+{{SCENES}}
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#prog", { scaleX: 0 }, { scaleX: 1, duration: {{TOTAL}}, ease: "none" }, 0);
+      tl.fromTo(".ring", { rotation: 0 }, { rotation: 90, duration: {{TOTAL}}, ease: "none" }, 0);
+{{ANIMS}}
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

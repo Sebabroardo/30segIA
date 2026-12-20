@@ -1,0 +1,19 @@
+{
+  "file": "2026-12-21-ticket-super.mp4",
+  "scenes": [
+    {"type": "hook", "title": "¿A dónde se va tu plata?", "sub": "Mirá este truco 👀",
+     "narr": "¿Querés saber a dónde se va tu plata en el súper? Mirá esto."},
+    {"type": "text", "emoji": "🧾", "text": "Tirás el ticket… y nunca sabés en qué gastaste",
+     "narr": "Siempre tirás el ticket, y nunca sabés en qué gastaste."},
+    {"type": "step", "n": 1, "emoji": "📸", "text": "Sacale una foto al ticket",
+     "narr": "Paso uno: sacale una foto al ticket."},
+    {"type": "step", "n": 2, "emoji": "💬", "text": "Subila a ChatGPT, Claude o Gemini",
+     "narr": "Paso dos: subila a Chat GPT, Claude o Gémini."},
+    {"type": "chat", "n": 3, "prompt": "Pasá este ticket a una tabla con producto, precio y categoría",
+     "narr": "Paso tres: pedile: pasá este ticket a una tabla con producto, precio y categoría."},
+    {"type": "cards", "title": "Listo para pegar en Excel 📊",
+     "items": ["🥛 Lácteos · $8.450", "🥩 Carnicería · $21.300", "🧴 Limpieza · $6.900"],
+     "narr": "Y listo: tu planilla ordenada por categoría, para pegar en Excel."},
+    {"type": "outro", "narr": "Seguime, que todos los días te traigo un truco de IA."}
+  ]
+}
