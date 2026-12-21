@@ -1,0 +1,51 @@
+{
+ "file": "2026-12-26-entrevista.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "¿Entrevista de trabajo?",
+   "sub": "💼 Practicala antes",
+   "narr": "¿Tenés una entrevista de trabajo y te morís de nervios?"
+  },
+  {
+   "type": "text",
+   "emoji": "😰",
+   "text": "Los nervios te juegan en contra",
+   "narr": "Sabés lo que querés decir, pero en el momento te trabás."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "📋",
+   "text": "Pegale el aviso del trabajo",
+   "narr": "Pegale el aviso del trabajo a ChatGPT, Claude o Gemini."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "Sé el entrevistador, de a una pregunta",
+   "narr": "Pedile que sea el entrevistador y te haga una pregunta por vez."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "🎯",
+   "text": "Respondé y pedí devolución",
+   "narr": "Respondé como si fuera de verdad, y pedile que te diga qué mejorar."
+  },
+  {
+   "type": "cards",
+   "title": "Entrevista practicada ✅",
+   "items": [
+    "✅ Preguntas reales",
+    "💬 Mejores respuestas",
+    "😌 Menos nervios"
+   ],
+   "narr": "Listo: llegás a la entrevista con todo practicado."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

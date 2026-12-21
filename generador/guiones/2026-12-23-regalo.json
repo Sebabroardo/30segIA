@@ -1,0 +1,51 @@
+{
+ "file": "2026-12-23-regalo.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "¿Te falta un regalo?",
+   "sub": "🎁 En 30 segundos",
+   "narr": "¿Te falta un regalo y no tenés idea qué comprar?"
+  },
+  {
+   "type": "text",
+   "emoji": "😩",
+   "text": "Recorrés todo… y nada",
+   "narr": "Das vueltas por todos lados y no encontrás nada."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "🧑",
+   "text": "Contale cómo es la persona",
+   "narr": "Contale a ChatGPT, Claude o Gemini cómo es: edad, gustos, qué hace."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "Dame 5 ideas con mi presupuesto, que consiga hoy",
+   "narr": "Decile cuánto querés gastar y pedile cinco ideas que consigas hoy."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "🔁",
+   "text": "¿No te cierra? Pedí más",
+   "narr": "¿Ninguna te convence? Pedile otras cinco, más originales."
+  },
+  {
+   "type": "cards",
+   "title": "Regalo resuelto ✅",
+   "items": [
+    "📚 Un libro de su tema",
+    "🧉 Un kit de mate",
+    "🎟️ Una salida juntos"
+   ],
+   "narr": "Listo: regalo resuelto, sin dar vueltas."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

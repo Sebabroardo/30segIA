@@ -1,0 +1,51 @@
+{
+ "file": "2026-12-25-factura-luz.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "¿Entendés tu factura de luz?",
+   "sub": "💡 Ahora sí",
+   "narr": "¿Vos entendés algo de tu factura de luz?"
+  },
+  {
+   "type": "text",
+   "emoji": "🤯",
+   "text": "Cargos, impuestos… y pagás sin saber",
+   "narr": "Cargos fijos, impuestos, kilovatios… y pagás sin saber qué."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "📸",
+   "text": "Sacale una foto (tapá tus datos)",
+   "narr": "Sacale una foto, tapá tu nombre y número de cliente, y subila a ChatGPT, Claude o Gemini."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "Explicámela como si tuviera 10 años",
+   "narr": "Pedile que te la explique como si tuvieras diez años."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "💸",
+   "text": "Preguntá cómo pagar menos",
+   "narr": "Después preguntale cómo hacer para que el mes que viene venga más barata."
+  },
+  {
+   "type": "cards",
+   "title": "Factura clara ✅",
+   "items": [
+    "💡 Qué consumís",
+    "🧾 Cuánto es impuesto",
+    "💸 3 ideas para ahorrar"
+   ],
+   "narr": "Listo: sabés qué pagás, y cómo bajarla."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

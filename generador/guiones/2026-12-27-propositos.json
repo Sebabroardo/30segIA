@@ -1,0 +1,51 @@
+{
+ "file": "2026-12-27-propositos.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "¿Tus propósitos duran hasta enero?",
+   "sub": "🎯 Este año no",
+   "narr": "¿Tus propósitos de año nuevo duran hasta el diez de enero?"
+  },
+  {
+   "type": "text",
+   "emoji": "😅",
+   "text": "Muy grandes… y los abandonás",
+   "narr": "Te proponés cosas enormes, y para febrero ya las dejaste."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "✍️",
+   "text": "Contale tu propósito",
+   "narr": "Contale a ChatGPT, Claude o Gemini qué querés lograr en 2027."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "Plan de 30 días, 10 minutos por día",
+   "narr": "Pedile un plan de treinta días, con diez minutos por día."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "🧲",
+   "text": "Imprimilo y pegalo en la heladera",
+   "narr": "Pedile que lo pase a una lista, imprimila y pegala en la heladera."
+  },
+  {
+   "type": "cards",
+   "title": "Plan de 30 días ✅",
+   "items": [
+    "Semana 1: arrancar fácil",
+    "Semana 2: sumar un poco",
+    "Semana 4: ya es hábito"
+   ],
+   "narr": "Listo: un propósito chiquito que sí vas a cumplir."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

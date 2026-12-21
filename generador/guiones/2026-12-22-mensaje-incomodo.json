@@ -1,0 +1,51 @@
+{
+ "file": "2026-12-22-mensaje-incomodo.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "¿Mensaje incómodo?",
+   "sub": "Sin pelearte",
+   "narr": "¿Tenés que mandar un mensaje incómodo?"
+  },
+  {
+   "type": "text",
+   "emoji": "😤",
+   "text": "Lo escribís enojado… y sale peor",
+   "narr": "Al dueño, al jefe, al grupo del colegio… lo escribís caliente y sale peor."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "🗣️",
+   "text": "Contale qué pasó, tal cual",
+   "narr": "Abrí ChatGPT, Claude o Gemini y contale qué pasó, con bronca y todo."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "Escribilo firme pero amable, en 5 líneas",
+   "narr": "Pedile que lo escriba firme pero amable, en cinco líneas."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "🎚️",
+   "text": "¿Muy duro? Pedí «más suave»",
+   "narr": "Si queda muy duro o muy blando, decile más suave, o más directo."
+  },
+  {
+   "type": "cards",
+   "title": "Mensaje claro, sin pelea ✅",
+   "items": [
+    "Hola, te escribo por…",
+    "Necesito que lo resolvamos",
+    "¡Gracias por entender!"
+   ],
+   "narr": "Listo: un mensaje claro que no arranca una guerra."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

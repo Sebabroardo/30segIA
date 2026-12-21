@@ -1,0 +1,51 @@
+{
+ "file": "2026-12-24-brindis.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "¿Te toca el brindis?",
+   "sub": "🥂 Esta noche",
+   "narr": "¿Esta noche te toca decir unas palabras en la mesa?"
+  },
+  {
+   "type": "text",
+   "emoji": "😶",
+   "text": "Y te quedás en blanco",
+   "narr": "Todos con la copa en la mano, mirándote… y te quedás en blanco."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "👨‍👩‍👧",
+   "text": "Contale quiénes van a estar",
+   "narr": "Contale a ChatGPT, Claude o Gemini quiénes van a estar y qué pasó este año."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "Brindis de 1 minuto, emotivo y con humor",
+   "narr": "Pedile un brindis de un minuto, emotivo y con algo de humor."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "📣",
+   "text": "Leelo en voz alta y ajustá",
+   "narr": "Leelo en voz alta. Si no suena a vos, pedile que lo haga más simple."
+  },
+  {
+   "type": "cards",
+   "title": "Brindis armado ✅",
+   "items": [
+    "🥂 Dura 1 minuto",
+    "😂 Un toque de humor",
+    "❤️ Final emotivo"
+   ],
+   "narr": "Listo: brindis armado, y quedás como un genio."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}
