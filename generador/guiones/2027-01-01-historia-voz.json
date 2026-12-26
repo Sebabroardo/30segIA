@@ -1,0 +1,50 @@
+{
+ "file": "2027-01-01-historia-voz.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "HISTORIA REAL",
+   "emoji": "🎙️",
+   "title": "Volvió a hablar después de 18 años",
+   "sub": "Con su propia voz",
+   "narr": "Ann perdió la voz a los treinta años. Dieciocho años después, volvió a hablar."
+  },
+  {
+   "type": "text",
+   "emoji": "🧠",
+   "text": "Un ACV la dejó sin habla",
+   "narr": "Un ACV la dejó paralizada. Podía pensar las palabras, pero no decirlas."
+  },
+  {
+   "type": "text",
+   "emoji": "🔌",
+   "text": "253 electrodos sobre el cerebro",
+   "narr": "Le pusieron una lámina finita con doscientos cincuenta y tres electrodos sobre el cerebro."
+  },
+  {
+   "type": "text",
+   "emoji": "🤖",
+   "text": "Una IA aprendió sus señales",
+   "narr": "Y durante semanas, una IA aprendió qué señal era cada sonido."
+  },
+  {
+   "type": "text",
+   "emoji": "💍",
+   "text": "¿Y la voz? De su casamiento",
+   "narr": "Para la voz, usaron una grabación de su propio casamiento."
+  },
+  {
+   "type": "cards",
+   "title": "En el laboratorio",
+   "items": [
+    "💬 Casi 80 palabras por minuto",
+    "⌨️ Antes: 14 por minuto"
+   ],
+   "narr": "Así pasó de catorce palabras por minuto a casi ochenta. Todavía es un experimento, pero suena a ella."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "file": "2027-01-03-historia-mamografias.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "HISTORIA REAL",
+   "emoji": "🎗️",
+   "title": "¿Puede una IA ayudar a verlo?",
+   "sub": "Lo probaron 🇸🇪",
+   "narr": "¿Puede una IA ayudar a encontrar un cáncer que se estaba pasando por alto? En Suecia lo probaron."
+  },
+  {
+   "type": "text",
+   "emoji": "👩",
+   "text": "Más de 100.000 mujeres",
+   "narr": "Participaron más de cien mil mujeres, que fueron a hacerse su mamografía de siempre."
+  },
+  {
+   "type": "text",
+   "emoji": "⚖️",
+   "text": "La mitad con IA, la mitad sin",
+   "narr": "A un grupo lo revisaron como siempre. En el otro, una IA marcaba lo sospechoso."
+  },
+  {
+   "type": "text",
+   "emoji": "👩‍⚕️",
+   "text": "La última palabra, de los médicos",
+   "narr": "Pero la decisión siempre la tomó un médico."
+  },
+  {
+   "type": "cards",
+   "title": "Con ayuda de la IA",
+   "items": [
+    "🔎 29% más cánceres detectados",
+    "⏱️ 44% menos lectura"
+   ],
+   "narr": "Con la IA detectaron un veintinueve por ciento más de cánceres. Y los médicos tuvieron casi la mitad de trabajo de lectura."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

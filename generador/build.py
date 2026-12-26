@@ -56,7 +56,10 @@ def esc(s):
 def scene_html(i, sc):
     t = sc["type"]
     if t == "hook":
-        return f'''<div class="center"><div class="hook-title a">{esc(sc["title"])}</div>
+        # opcionales: "pill" (etiqueta arriba, ej. HISTORIA REAL) y "emoji"
+        extra = f'<div class="pill a">{esc(sc["pill"])}</div>' if sc.get("pill") else ""
+        extra += f'<div class="big-emoji a">{sc["emoji"]}</div>' if sc.get("emoji") else ""
+        return f'''<div class="center">{extra}<div class="hook-title a">{esc(sc["title"])}</div>
 <div class="hook-sub a">{esc(sc["sub"])}</div></div>'''
     if t == "text":
         return f'''<div class="center"><div class="big-emoji a">{sc["emoji"]}</div>

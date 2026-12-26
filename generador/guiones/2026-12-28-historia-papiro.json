@@ -1,0 +1,50 @@
+{
+ "file": "2026-12-28-historia-papiro.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "HISTORIA REAL",
+   "emoji": "📜",
+   "title": "Si lo abrís, se deshace",
+   "sub": "2.000 años 🌋",
+   "narr": "Este rollo tiene casi dos mil años. Y si lo abrís, se deshace."
+  },
+  {
+   "type": "text",
+   "emoji": "🌋",
+   "text": "Lo quemó el Vesubio en el año 79",
+   "narr": "Lo quemó el Vesubio en el año setenta y nueve. Nadie podía leer lo que tenía adentro."
+  },
+  {
+   "type": "text",
+   "emoji": "🩻",
+   "text": "Lo escanearon cerrado",
+   "narr": "Primero lo escanearon cerrado, como en una tomografía."
+  },
+  {
+   "type": "text",
+   "emoji": "🧑‍💻",
+   "text": "Un estudiante de 21 años entrenó una IA",
+   "narr": "Después Luke, un estudiante de veintiún años, entrenó una IA para buscar rastros de tinta casi invisibles."
+  },
+  {
+   "type": "text",
+   "emoji": "🔍",
+   "text": "Aparecieron letras griegas",
+   "narr": "Y entre las fibras quemadas aparecieron letras griegas."
+  },
+  {
+   "type": "cards",
+   "title": "¿Qué decía? 👀",
+   "items": [
+    "🟣 «Púrpura»",
+    "🏆 Premio: USD 40.000"
+   ],
+   "narr": "Formaban una palabra: púrpura. Y ganó cuarenta mil dólares."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

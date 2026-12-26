@@ -1,0 +1,45 @@
+{
+ "file": "2026-12-29-historia-nazca.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "HISTORIA REAL",
+   "emoji": "🏜️",
+   "title": "Estaban ahí hace 2.000 años",
+   "sub": "Y nadie las vio 👀",
+   "narr": "En el desierto de Nazca había cientos de dibujos que nadie había visto."
+  },
+  {
+   "type": "text",
+   "emoji": "🛩️",
+   "text": "Se conocían unas 430 figuras",
+   "narr": "Se conocían unas cuatrocientas treinta figuras. Pero muchas son chicas, y están casi borradas."
+  },
+  {
+   "type": "text",
+   "emoji": "🤖",
+   "text": "Una IA revisó las fotos aéreas",
+   "narr": "Entonces le dieron a una IA las fotos aéreas, para que marcara dónde podía haber algo."
+  },
+  {
+   "type": "text",
+   "emoji": "🥾",
+   "text": "Los arqueólogos fueron a pie",
+   "narr": "Y los arqueólogos fueron caminando a comprobarlo, punto por punto."
+  },
+  {
+   "type": "cards",
+   "title": "En 6 meses de campo",
+   "items": [
+    "✏️ 303 figuras nuevas",
+    "🦙 Llamas y personas",
+    "🐋 También orcas"
+   ],
+   "narr": "En seis meses confirmaron trescientas tres figuras nuevas. Casi el doble de las que se conocían."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

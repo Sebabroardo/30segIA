@@ -1,0 +1,51 @@
+{
+ "file": "2026-12-30-historia-17-medicos.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "HISTORIA REAL",
+   "emoji": "🩺",
+   "title": "17 médicos no lo encontraron",
+   "sub": "3 años con dolor",
+   "narr": "Un nene pasó tres años con dolor. Lo vieron diecisiete médicos, y nadie sabía qué tenía."
+  },
+  {
+   "type": "text",
+   "emoji": "🧩",
+   "text": "Cada uno miraba una parte",
+   "narr": "Cada especialista miraba su parte, y ninguno unía todo."
+  },
+  {
+   "type": "text",
+   "emoji": "👩‍💻",
+   "text": "La mamá le contó todo a ChatGPT",
+   "narr": "La mamá cargó en ChatGPT los síntomas y las notas de la resonancia, línea por línea."
+  },
+  {
+   "type": "text",
+   "emoji": "💡",
+   "text": "Le dio una pista",
+   "narr": "La IA le sugirió un problema poco común en la médula."
+  },
+  {
+   "type": "text",
+   "emoji": "👩‍⚕️",
+   "text": "Ella llevó la idea a una médica",
+   "narr": "Con esa pista fue a ver a otra neurocirujana."
+  },
+  {
+   "type": "cards",
+   "title": "¿Y qué pasó?",
+   "items": [
+    "✅ La médica lo confirmó",
+    "🏥 Lo operaron",
+    "🙂 Empezó a recuperarse"
+   ],
+   "narr": "Ella miró las imágenes y lo confirmó. La IA dio la pista, y la médica, el diagnóstico."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

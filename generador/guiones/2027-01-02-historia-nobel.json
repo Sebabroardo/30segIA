@@ -1,0 +1,44 @@
+{
+ "file": "2027-01-02-historia-nobel.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "HISTORIA REAL",
+   "emoji": "🏅",
+   "title": "Una IA terminó en un Nobel",
+   "sub": "¿Qué resolvió? 🤔",
+   "narr": "Una IA resolvió algo que la ciencia buscaba hacía cincuenta años. Y terminó en un Nobel."
+  },
+  {
+   "type": "text",
+   "emoji": "🧬",
+   "text": "Tu cuerpo funciona con proteínas",
+   "narr": "Tu cuerpo funciona gracias a las proteínas. Y lo que hace cada una depende de su forma."
+  },
+  {
+   "type": "text",
+   "emoji": "🔬",
+   "text": "60 años para ver 170.000",
+   "narr": "Verlas es lentísimo. En sesenta años se descifraron unas ciento setenta mil."
+  },
+  {
+   "type": "text",
+   "emoji": "🤖",
+   "text": "AlphaFold aprendió a predecirlas",
+   "narr": "Hasta que una IA llamada Alfa Fold aprendió a predecir esa forma."
+  },
+  {
+   "type": "cards",
+   "title": "¿En qué terminó?",
+   "items": [
+    "🧬 200 millones de proteínas",
+    "🏅 Nobel de Química 2024"
+   ],
+   "narr": "En dos mil veintidós ya había publicado unos doscientos millones. Y sus creadores ganaron el Nobel de Química."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

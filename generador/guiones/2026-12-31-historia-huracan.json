@@ -1,0 +1,44 @@
+{
+ "file": "2026-12-31-historia-huracan.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "HISTORIA REAL",
+   "emoji": "⛈️",
+   "title": "Lo vio venir 9 días antes",
+   "sub": "Una IA 🤖",
+   "narr": "En dos mil veintitrés, una IA avisó dónde iba a pegar un huracán, nueve días antes."
+  },
+  {
+   "type": "text",
+   "emoji": "🖥️",
+   "text": "Un pronóstico normal lleva horas",
+   "narr": "Un pronóstico tradicional puede llevar horas en una supercomputadora enorme."
+  },
+  {
+   "type": "text",
+   "emoji": "📚",
+   "text": "Aprendió de 40 años de clima",
+   "narr": "Esta IA aprendió de cuarenta años de datos del clima, y tarda menos de un minuto."
+  },
+  {
+   "type": "text",
+   "emoji": "🌊",
+   "text": "Huracán Lee, en el Atlántico",
+   "narr": "Cuando apareció el huracán Lee, dijo que iba a tocar tierra en Nueva Escocia, Canadá."
+  },
+  {
+   "type": "cards",
+   "title": "¿Quién lo vio primero?",
+   "items": [
+    "🤖 IA: 9 días antes",
+    "📡 Tradicional: 6 días antes"
+   ],
+   "narr": "Y acertó. Los pronósticos tradicionales lo confirmaron recién seis días antes. Son tres días más para prepararse."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}
