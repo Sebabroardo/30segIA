@@ -1,0 +1,51 @@
+{
+ "file": "2026-12-31-trivia.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "¿Qué hacemos hasta las 12?",
+   "sub": "🕛 A jugar",
+   "narr": "¿Terminaron de cenar y falta un montón para las doce?"
+  },
+  {
+   "type": "text",
+   "emoji": "📱",
+   "text": "Todos con el celular",
+   "narr": "Cada uno con su celular, y nadie habla."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "👨‍👩‍👧‍👦",
+   "text": "Contale quiénes están",
+   "narr": "Contale a ChatGPT, Claude o Gemini quiénes están y alguna anécdota de cada uno."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "Armá una trivia de la familia",
+   "narr": "Pedile una trivia de la familia con diez preguntas."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "🎤",
+   "text": "Leé las preguntas en voz alta",
+   "narr": "Leelas en voz alta. El que pierde, lava los platos."
+  },
+  {
+   "type": "cards",
+   "title": "Trivia lista ✅",
+   "items": [
+    "❓ 10 preguntas",
+    "😂 Anécdotas de ustedes",
+    "🍽️ El que pierde lava"
+   ],
+   "narr": "Listo: se pasó la hora volando. ¡Feliz año!"
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "file": "2027-01-03-planta.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "¿Se te muere la planta?",
+   "sub": "🪴 Salvala",
+   "narr": "¿Se te está muriendo una planta y no sabés por qué?"
+  },
+  {
+   "type": "text",
+   "emoji": "🤷",
+   "text": "¿Mucha agua? ¿Poca? ¿Mucho sol?",
+   "narr": "La regás más, la movés de lugar… y sigue igual."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "📸",
+   "text": "Foto de la planta y de una hoja",
+   "narr": "Sacale una foto entera y otra de cerca a una hoja."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "¿Qué le pasa y qué hago?",
+   "narr": "Subilas a ChatGPT, Claude o Gemini y preguntá qué le pasa."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "💧",
+   "text": "Contale cuánto la regás y el sol",
+   "narr": "Contale cada cuánto la regás y cuánto sol le da."
+  },
+  {
+   "type": "cards",
+   "title": "Plan para salvarla ✅",
+   "items": [
+    "🌱 Qué planta es",
+    "💧 Cuánta agua",
+    "☀️ Dónde ponerla"
+   ],
+   "narr": "Listo: ya sabés por dónde empezar a salvarla."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

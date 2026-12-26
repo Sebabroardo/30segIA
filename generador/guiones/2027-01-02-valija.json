@@ -1,0 +1,51 @@
+{
+ "file": "2027-01-02-valija.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "¿Siempre te olvidás algo?",
+   "sub": "🧳 Esta vez no",
+   "narr": "¿Siempre te olvidás algo cuando armás la valija?"
+  },
+  {
+   "type": "text",
+   "emoji": "🔌",
+   "text": "Llegás… y falta el cargador",
+   "narr": "Llegás, abrís la valija, y falta el cargador."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "🏖️",
+   "text": "Decile a dónde vas y cuántos días",
+   "narr": "Decile a ChatGPT, Claude o Gemini a dónde vas, cuántos días y con quién."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "Lista de valija, sin cosas de más",
+   "narr": "Pedile la lista para la valija, sin cosas de más."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "⏰",
+   "text": "Pedí lo de último momento aparte",
+   "narr": "Y que te ponga aparte lo que guardás a último momento."
+  },
+  {
+   "type": "cards",
+   "title": "Valija completa ✅",
+   "items": [
+    "👕 Ropa justa",
+    "💊 Remedios y documentos",
+    "🔌 Último momento"
+   ],
+   "narr": "Listo: valija completa y cierra sin sentarte arriba."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

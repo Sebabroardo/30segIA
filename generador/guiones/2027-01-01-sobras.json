@@ -1,0 +1,51 @@
+{
+ "file": "2027-01-01-sobras.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "¿Te sobró comida?",
+   "sub": "🍗 De anoche",
+   "narr": "¿Te quedó la heladera llena de sobras?"
+  },
+  {
+   "type": "text",
+   "emoji": "😩",
+   "text": "Otra vez lo mismo…",
+   "narr": "Nadie quiere comer lo mismo tres días seguidos."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "📸",
+   "text": "Sacales una foto a las sobras",
+   "narr": "Sacales una foto y subila a ChatGPT, Claude o Gemini."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "Dame 3 platos nuevos con esto",
+   "narr": "Pedile tres platos nuevos con lo que ve."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "❄️",
+   "text": "Preguntá qué comer primero",
+   "narr": "Preguntale qué conviene comer primero y qué se puede frizar."
+  },
+  {
+   "type": "cards",
+   "title": "3 platos nuevos ✅",
+   "items": [
+    "🥪 Sándwich de vitel toné",
+    "🥧 Tarta de pollo",
+    "🥗 Ensalada completa"
+   ],
+   "narr": "Listo: comés distinto y no tirás nada."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

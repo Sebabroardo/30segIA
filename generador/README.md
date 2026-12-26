@@ -1,12 +1,13 @@
 # Generador de videos de 30 Segundos de IA
 
-Arma cada video gratis con HyperFrames (código abierto) y la voz local Kokoro (`ef_dora`).
+Arma cada video gratis con HyperFrames (código abierto) y la voz local Kokoro "suave" (mezcla 40% `ef_dora` + 60% `af_heart`; con `VOZ=dora` vuelve la anterior).
 
 ## Preparar el entorno (una vez por sesión)
 ```bash
 mkdir -p /home/claude/hf-test && cd /home/claude/hf-test && npm i hyperframes@0.10.58 && npx hyperframes telemetry disable
 pip install --break-system-packages kokoro-onnx soundfile
 cd <este repo>/generador && npm init -y && npm i gsap @fontsource/nunito
+mkdir -p voz && for f in kokoro-v1.0.onnx voices-v1.0.bin; do curl -L -o voz/$f https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
 ```
 
 ## Hacer un video

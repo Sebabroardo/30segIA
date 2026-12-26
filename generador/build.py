@@ -2,7 +2,7 @@
 """Arma un video de "30 Segundos de IA" a partir de un guion JSON.
 
 Uso: python3 build.py guion.json carpeta_salida
-Genera la voz por escena (Kokoro, voz ef_dora), arma la composición HyperFrames,
+Genera la voz por escena (Kokoro, voz "suave"), arma la composición HyperFrames,
 renderiza el video mudo y le mezcla voz + música de fondo.
 """
 import json, os, re, shutil, subprocess, sys, html, wave, contextlib
@@ -11,6 +11,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 HF = ["npx", "--prefix", "/home/claude/hf-test", "hyperframes"]
 VOICE = "ef_dora"
 SPEED = "1.08"
+VOZ = os.environ.get("VOZ", "suave")   # "suave" (actual) o "dora" (la anterior)
+DICHO = {"Claude": "Clod", "Gemini": "Jémini"}  # cómo se escribe -> cómo lo dice la voz
+_kokoro = None
 LEAD = 0.15   # silencio antes de cada frase
 TAIL = 0.35   # aire después de cada frase
 
@@ -28,7 +31,21 @@ def wav_len(path):
 
 
 def tts(text, out):
-    run(HF + ["tts", text, "--voice", VOICE, "--speed", SPEED, "-o", out])
+    if VOZ == "dora":
+        run(HF + ["tts", text, "--voice", VOICE, "--speed", SPEED, "-o", out])
+        return wav_len(out)
+    # voz "suave" (elegida por Sebastian el 26/12/2026): mezcla de dos voces de Kokoro
+    import soundfile
+    from kokoro_onnx import Kokoro
+    global _kokoro
+    if _kokoro is None:
+        d = os.environ.get("KOKORO_DIR", os.path.join(HERE, "voz"))
+        _kokoro = Kokoro(os.path.join(d, "kokoro-v1.0.onnx"), os.path.join(d, "voices-v1.0.bin"))
+    estilo = _kokoro.get_voice_style("ef_dora") * 0.4 + _kokoro.get_voice_style("af_heart") * 0.6
+    for escrito, dicho in DICHO.items():
+        text = text.replace(escrito, dicho)
+    audio, sr = _kokoro.create(text, voice=estilo, speed=float(SPEED), lang="es-419")
+    soundfile.write(out, audio, sr, subtype="PCM_16")
     return wav_len(out)
 
 

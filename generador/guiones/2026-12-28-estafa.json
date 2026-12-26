@@ -1,0 +1,51 @@
+{
+ "file": "2026-12-28-estafa.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "¿Te llegó un mensaje raro?",
+   "sub": "🚨 Ojo",
+   "narr": "¿Te llegó un mensaje raro y no sabés si es una estafa?"
+  },
+  {
+   "type": "text",
+   "emoji": "😨",
+   "text": "«Su cuenta será bloqueada»",
+   "narr": "Te apuran, te asustan… y terminás tocando el link."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "📸",
+   "text": "No toques nada. Sacale captura",
+   "narr": "No toques nada. Sacale una captura y tapá tus datos."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "¿Qué señales de estafa ves acá?",
+   "narr": "Subila a ChatGPT, Claude o Gemini y preguntale qué señales de estafa ve."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "☎️",
+   "text": "Confirmá por el canal oficial",
+   "narr": "Y antes de responder, llamá vos al número oficial. La IA también se equivoca."
+  },
+  {
+   "type": "cards",
+   "title": "Señales de estafa 🚩",
+   "items": [
+    "⏰ Te apuran",
+    "🔗 Link raro",
+    "🔑 Te piden claves"
+   ],
+   "narr": "Listo: ya sabés qué mirar para que no te agarren de inocente."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

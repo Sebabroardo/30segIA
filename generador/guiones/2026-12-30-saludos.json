@@ -1,0 +1,51 @@
+{
+ "file": "2026-12-30-saludos.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "¿El mismo saludo a todos?",
+   "sub": "🎆 Este año no",
+   "narr": "¿Le mandás el mismo saludo de Año Nuevo a todo el mundo?"
+  },
+  {
+   "type": "text",
+   "emoji": "😬",
+   "text": "Se nota que es copiado",
+   "narr": "Se nota que es copiado, y nadie lo contesta."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "📝",
+   "text": "Anotá 5 personas y un recuerdo",
+   "narr": "Anotá cinco personas y algo que vivieron juntos este año."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "Un saludo corto y distinto para cada una",
+   "narr": "Pasáselo a ChatGPT, Claude o Gemini y pedile un saludo corto para cada una."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "✍️",
+   "text": "Cambiale algo con tus palabras",
+   "narr": "Cambiale una frase, así suena a vos."
+  },
+  {
+   "type": "cards",
+   "title": "5 saludos distintos ✅",
+   "items": [
+    "👵 Para la abuela",
+    "🍻 Para tu amigo",
+    "💼 Para tu jefa"
+   ],
+   "narr": "Listo: cinco saludos distintos en dos minutos."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

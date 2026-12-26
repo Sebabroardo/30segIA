@@ -1,0 +1,51 @@
+{
+ "file": "2026-12-29-compras-31.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "¿Cuánta comida compro?",
+   "sub": "🛒 Para el 31",
+   "narr": "¿Sos el que cocina el 31 y no sabés cuánto comprar?"
+  },
+  {
+   "type": "text",
+   "emoji": "😅",
+   "text": "O falta… o sobra para una semana",
+   "narr": "O te quedás corto, o comés lo mismo hasta Reyes."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "👨‍👩‍👧‍👦",
+   "text": "Contale cuántos son y el menú",
+   "narr": "Contale a ChatGPT, Claude o Gemini cuántos son y qué vas a hacer."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "Calculá cantidades y armá la lista",
+   "narr": "Pedile las cantidades y la lista de compras."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "⏱️",
+   "text": "Pedí los horarios de cocina",
+   "narr": "Y pedile a qué hora arrancar cada cosa para cenar a las diez."
+  },
+  {
+   "type": "cards",
+   "title": "Todo calculado ✅",
+   "items": [
+    "⚖️ Cantidades justas",
+    "🛒 Lista completa",
+    "⏱️ Horarios de cocina"
+   ],
+   "narr": "Listo: comprás lo justo y cocinás sin correr."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}
