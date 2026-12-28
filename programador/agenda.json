@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "2026-12-29-compras-31",
+    "fecha": "2026-12-29T12:00:00-03:00",
+    "video": "https://raw.githubusercontent.com/Sebabroardo/30segIA/main/videos/2026-12-29-compras-31.mp4",
+    "titulo": "Cuánta comida comprar para Año Nuevo: la IA te hace la cuenta #shorts",
+    "texto": "¿Cocinás el 31? 🛒 Decile a la IA cuántos son y qué vas a hacer, y te arma las cantidades, la lista y los horarios.\n\nPrompt para copiar 👇\n“El 31 somos [adultos] adultos y [chicos] chicos. El menú es [menú]. Calculá cuánto comprar de cada cosa, armame la lista del súper y decime a qué hora empezar cada plato para cenar a las 22.”\n\nFunciona con ChatGPT, Claude o Gemini. Guardalo antes de ir al súper 📌\n\nSeguime: un truco de IA por día.\n\nVoz generada con IA.\n\n#inteligenciaartificial #trucosdeia #chatgpt #añonuevo #ia",
+    "instagram": false
+  }
+]
