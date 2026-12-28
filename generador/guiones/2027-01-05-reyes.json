@@ -1,0 +1,51 @@
+{
+ "file": "2027-01-05-reyes.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Esta noche, dejá esto en los zapatitos",
+   "sub": "👟 ¿Qué es?",
+   "narr": "Esta noche, dejá algo más que un regalo en los zapatitos."
+  },
+  {
+   "type": "text",
+   "emoji": "🥹",
+   "text": "No cuesta nada",
+   "narr": "No cuesta nada, y capaz es lo que más recuerdan."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "📝",
+   "text": "Anotá su nombre y 2 cosas lindas",
+   "narr": "Anotá su nombre y dos cosas lindas que hizo este año."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "Escribile algo corto y mágico",
+   "narr": "Pasáselo a ChatGPT, Claude o Gemini y pedile un texto corto y mágico."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "✍️",
+   "text": "Copialo a mano, con otra letra",
+   "narr": "Y copialo a mano, con otra letra, para que no te descubran."
+  },
+  {
+   "type": "cards",
+   "title": "Una carta de los Reyes 👑",
+   "items": [
+    "📛 Con su nombre",
+    "⭐ Lo que hizo bien",
+    "🐪 Saludo de los camellos"
+   ],
+   "narr": "¿Qué es? Una carta de los Reyes Magos, escrita solo para tu peque."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

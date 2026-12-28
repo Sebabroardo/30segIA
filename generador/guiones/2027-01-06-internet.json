@@ -1,0 +1,51 @@
+{
+ "file": "2027-01-06-internet.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Antes de pagar internet, decí esta frase",
+   "sub": "📞 ¿Cuál?",
+   "narr": "Antes de pagar internet, llamá y decí esta frase."
+  },
+  {
+   "type": "text",
+   "emoji": "🥊",
+   "text": "Pero primero, practicala",
+   "narr": "Pero si la decís dudando, no sirve. Primero practicala."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "💰",
+   "text": "Buscá cuánto pagás y otra oferta",
+   "narr": "Buscá cuánto pagás y cuánto cobra otra empresa."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "Hacé de operador y decime que no",
+   "narr": "Pedile a ChatGPT, Claude o Gemini que haga de operador y te diga que no."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "🗣️",
+   "text": "Practicá hasta que te salga firme",
+   "narr": "Practicá con el modo voz hasta que te salga firme."
+  },
+  {
+   "type": "cards",
+   "title": "«¿Qué me ofrecés para que me quede?»",
+   "items": [
+    "💰 Tu precio actual",
+    "📄 La otra oferta",
+    "🗣️ La frase"
+   ],
+   "narr": "¿La frase? Tengo una oferta mejor: ¿qué me ofrecés para que me quede?"
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

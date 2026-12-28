@@ -1,0 +1,51 @@
+{
+ "file": "2027-01-04-contrato.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Antes de firmar, buscá 2 palabras",
+   "sub": "✍️ ¿Cuáles?",
+   "narr": "Antes de firmar un contrato, buscá estas dos palabras."
+  },
+  {
+   "type": "text",
+   "emoji": "🔍",
+   "text": "Están en la letra chica",
+   "narr": "Suelen estar en la letra chica, y te pueden salir caras."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "📸",
+   "text": "Foto al contrato, sin tus datos",
+   "narr": "Sacale fotos al contrato y tapá tus datos."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "¿Qué me puede salir caro acá?",
+   "narr": "Subilas a ChatGPT, Claude o Gemini y preguntá qué te puede salir caro."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "👆",
+   "text": "Pedile la cláusula exacta",
+   "narr": "Pedile que te copie la cláusula exacta, y chequeala vos."
+  },
+  {
+   "type": "cards",
+   "title": "Renovación automática 🔁",
+   "items": [
+    "💸 Te siguen cobrando",
+    "📅 Hasta cuándo avisar",
+    "✉️ Cómo darte de baja"
+   ],
+   "narr": "¿Las dos palabras? Renovación automática: si no avisás a tiempo, te siguen cobrando."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

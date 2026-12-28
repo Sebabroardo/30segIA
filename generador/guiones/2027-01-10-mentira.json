@@ -1,0 +1,51 @@
+{
+ "file": "2027-01-10-mentira.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Pedile a la IA que te mienta",
+   "sub": "🤥 En serio",
+   "narr": "Si tenés que rendir, pedile a la IA que te mienta."
+  },
+  {
+   "type": "text",
+   "emoji": "😳",
+   "text": "Sí, a propósito",
+   "narr": "Sí, a propósito. Tiene un motivo."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "📸",
+   "text": "Foto a tu apunte",
+   "narr": "Sacale una foto a tu apunte y subila a ChatGPT, Claude o Gemini."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "Explicámelo con 3 errores",
+   "narr": "Pedile que te lo explique con tres errores escondidos."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "🕵️",
+   "text": "Encontralos sin mirar el apunte",
+   "narr": "Buscalos sin mirar el apunte, y después compará."
+  },
+  {
+   "type": "cards",
+   "title": "¿Los encontraste? Lo sabés ✅",
+   "items": [
+    "🏆 Los 3: a rendir",
+    "📖 Dos: un repaso",
+    "📚 Ninguno: a estudiar"
+   ],
+   "narr": "¿Para qué? Si encontrás los tres errores, el tema lo sabés."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

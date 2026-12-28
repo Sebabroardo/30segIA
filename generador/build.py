@@ -84,8 +84,12 @@ def scene_html(i, sc):
 
 def scene_anim(i, sc, start, dur):
     sel = f"#s{i}"
-    js = [f'tl.from("{sel} .a", {{opacity:0, y:60, scale:0.92, duration:0.45, ease:"back.out(1.7)", stagger:0.12}}, {start + 0.05:.2f});']
-    if sc["type"] == "hook":
+    if i == 0:
+        # la primera escena se ve entera desde el cuadro 0: es la portada en TikTok
+        js = [f'tl.from("{sel} .a", {{scale:1.08, duration:0.5, ease:"power3.out"}}, 0);']
+    else:
+        js = [f'tl.from("{sel} .a", {{opacity:0, y:60, scale:0.92, duration:0.45, ease:"back.out(1.7)", stagger:0.12}}, {start + 0.05:.2f});']
+    if sc["type"] == "hook" and i > 0:
         js.append(f'tl.from("{sel} .hook-title", {{scale:1.6, duration:0.35, ease:"power4.out"}}, {start:.2f});')
     if sc["type"] in ("text", "step"):
         js.append(f'tl.to("{sel} .big-emoji", {{rotation:-8, yoyo:true, repeat:3, duration:0.25, ease:"sine.inOut"}}, {start + 0.6:.2f});')

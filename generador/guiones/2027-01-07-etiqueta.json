@@ -1,0 +1,51 @@
+{
+ "file": "2027-01-07-etiqueta.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Antes de lavar, buscá un triángulo",
+   "sub": "🔺 ¿Lo viste?",
+   "narr": "Antes de lavar tu remera favorita, buscá un triángulo en la etiqueta."
+  },
+  {
+   "type": "text",
+   "emoji": "👀",
+   "text": "Si está tachado, ojo",
+   "narr": "Si está tachado, ojo: te está avisando algo."
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "📸",
+   "text": "Foto de cerca a la etiqueta",
+   "narr": "Sacale una foto de cerca a la etiqueta."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "¿Cómo la lavo sin arruinarla?",
+   "narr": "Subila a ChatGPT, Claude o Gemini y preguntá cómo lavarla."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "☀️",
+   "text": "Preguntá también cómo secarla",
+   "narr": "Preguntale también si va al secarropas o a la sombra."
+  },
+  {
+   "type": "cards",
+   "title": "Triángulo tachado = sin lavandina",
+   "items": [
+    "🔺 Sin lavandina",
+    "🌡️ Temperatura",
+    "☀️ Cómo secarla"
+   ],
+   "narr": "¿Y el triángulo tachado? Nada de lavandina, o chau remera."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

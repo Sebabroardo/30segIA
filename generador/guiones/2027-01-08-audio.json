@@ -1,0 +1,51 @@
+{
+ "file": "2027-01-08-audio.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "No escuches ese audio de 8 minutos",
+   "sub": "🎧 Hacé esto",
+   "narr": "No escuches ese audio de ocho minutos. Hacé esto."
+  },
+  {
+   "type": "text",
+   "emoji": "🤔",
+   "text": "Algo te está pidiendo…",
+   "narr": "En algún momento te pide algo. ¿Pero qué?"
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "👇",
+   "text": "Mantenelo apretado y tocá Transcribir",
+   "narr": "En WhatsApp, mantenelo apretado y tocá transcribir."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "¿Qué me está pidiendo?",
+   "narr": "Pegá el texto en ChatGPT, Claude o Gemini y preguntá qué te pide."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "💬",
+   "text": "Pedile también la respuesta",
+   "narr": "Y pedile una respuesta corta, lista para mandar."
+  },
+  {
+   "type": "cards",
+   "title": "«Llevá hielo» 🧊",
+   "items": [
+    "📝 Lo importante",
+    "✅ Lo que te pide",
+    "💬 Tu respuesta"
+   ],
+   "narr": "¿Qué decía en ocho minutos? Que lleves hielo."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "file": "2027-01-09-prendas.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Poné 5 prendas arriba de la cama",
+   "sub": "👕 Solo 5",
+   "narr": "Poné cinco prendas arriba de la cama. Solo cinco."
+  },
+  {
+   "type": "text",
+   "emoji": "🤔",
+   "text": "¿Cuántos conjuntos salen?",
+   "narr": "¿Cuántos conjuntos distintos te imaginás que salen?"
+  },
+  {
+   "type": "step",
+   "n": 1,
+   "emoji": "📸",
+   "text": "3 de arriba y 2 de abajo",
+   "narr": "Tres de arriba, dos de abajo, y sacales una foto."
+  },
+  {
+   "type": "chat",
+   "n": 2,
+   "prompt": "Armame todos los conjuntos",
+   "narr": "Subila a ChatGPT, Claude o Gemini y pedile todos los conjuntos."
+  },
+  {
+   "type": "step",
+   "n": 3,
+   "emoji": "📍",
+   "text": "Contale a dónde vas",
+   "narr": "Contale a dónde vas, y que te diga cuál va para cada día."
+  },
+  {
+   "type": "cards",
+   "title": "¡6 conjuntos! 🎉",
+   "items": [
+    "💼 Para trabajar",
+    "🌙 Para salir",
+    "🏖️ Para el finde"
+   ],
+   "narr": "¿Cuántos salieron? Seis. Casi una semana sin repetir."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

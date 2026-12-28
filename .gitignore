@@ -1,0 +1,6 @@
+generador/node_modules/
+generador/package.json
+generador/package-lock.json
+generador/voz
+generador/out/
+__pycache__/
