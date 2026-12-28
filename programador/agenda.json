@@ -1,10 +1,106 @@
 [
   {
+    "id": "2026-12-28-estafa",
+    "fecha": "2026-12-28T19:00:00-03:00",
+    "video": "https://raw.githubusercontent.com/Sebabroardo/30segIA/main/videos/2026-12-28-estafa.mp4",
+    "titulo": "¿Es una estafa? Preguntale a la IA antes de tocar el link #shorts",
+    "texto": "¿Te llegó un mensaje raro? 🚨 No toques el link: sacale captura, tapá tus datos y pedile a la IA que te marque las señales de estafa. Igual confirmá siempre por el canal oficial, porque la IA se puede equivocar.\n\nPrompt para copiar 👇\n“Me llegó este mensaje. Decime qué señales de estafa ves, explicámelas en simple y decime cómo confirmar si es verdadero sin tocar el link.”\n\nFunciona con ChatGPT, Claude o Gemini. Guardalo y pasáselo a tus viejos 📌\n\nSeguime: un truco de IA por día.\n\nVoz generada con IA.\n\n#inteligenciaartificial #trucosdeia #chatgpt #estafas #ia",
+    "instagram": false
+  },
+  {
     "id": "2026-12-29-compras-31",
     "fecha": "2026-12-29T12:00:00-03:00",
     "video": "https://raw.githubusercontent.com/Sebabroardo/30segIA/main/videos/2026-12-29-compras-31.mp4",
     "titulo": "Cuánta comida comprar para Año Nuevo: la IA te hace la cuenta #shorts",
     "texto": "¿Cocinás el 31? 🛒 Decile a la IA cuántos son y qué vas a hacer, y te arma las cantidades, la lista y los horarios.\n\nPrompt para copiar 👇\n“El 31 somos [adultos] adultos y [chicos] chicos. El menú es [menú]. Calculá cuánto comprar de cada cosa, armame la lista del súper y decime a qué hora empezar cada plato para cenar a las 22.”\n\nFunciona con ChatGPT, Claude o Gemini. Guardalo antes de ir al súper 📌\n\nSeguime: un truco de IA por día.\n\nVoz generada con IA.\n\n#inteligenciaartificial #trucosdeia #chatgpt #añonuevo #ia",
+    "instagram": false
+  },
+  {
+    "id": "2026-12-29-historia-nazca",
+    "fecha": "2026-12-29T19:00:00-03:00",
+    "video": "https://raw.githubusercontent.com/Sebabroardo/30segIA/main/videos/2026-12-29-historia-nazca.mp4",
+    "titulo": "La IA ayudó a encontrar 303 dibujos ocultos en Nazca #shorts",
+    "texto": "Con ayuda de una IA, un equipo de arqueólogos confirmó 303 figuras nuevas en Nazca. 🏜️ La IA marcó dónde mirar y ellos lo comprobaron a pie.\n\nPrompt para copiar 👇\n\"Mirá esta foto de mi viaje. Decime qué lugar puede ser, qué detalles se me pueden estar pasando y qué tan seguro estás de cada cosa.\"\n\nFunciona con ChatGPT, Claude o Gemini. Guardalo para tu próximo viaje 📌\n\nFuente: Universidad de Yamagata, revista PNAS (2024).\n\nSeguime: un truco de IA por día.\n\nVoz generada con IA.\n\n#inteligenciaartificial #historiasreales #chatgpt #ia #nazca",
+    "instagram": false
+  },
+  {
+    "id": "2026-12-30-historia-17-medicos",
+    "fecha": "2026-12-30T12:00:00-03:00",
+    "video": "https://raw.githubusercontent.com/Sebabroardo/30segIA/main/videos/2026-12-30-historia-17-medicos.mp4",
+    "titulo": "17 médicos no lo encontraron y la IA dio la pista #shorts",
+    "texto": "Una mamá cargó los síntomas de su hijo en ChatGPT y encontró una pista. 🩺 Ojo: la IA se equivoca y no reemplaza al médico. El diagnóstico lo hizo una neurocirujana.\n\nPrompt para copiar 👇\n\"Ordená estos síntomas por fecha y armame 5 preguntas para llevarle a mi médico. No me des un diagnóstico: [síntomas].\"\n\nFunciona con ChatGPT, Claude o Gemini. Tapá tus datos personales y guardalo para tu próximo turno 📌\n\nFuente: TODAY / NBC (2023).\n\nSeguime: un truco de IA por día.\n\nVoz generada con IA.\n\n#inteligenciaartificial #historiasreales #chatgpt #ia #salud",
+    "instagram": false
+  },
+  {
+    "id": "2026-12-30-saludos",
+    "fecha": "2026-12-30T19:00:00-03:00",
+    "video": "https://raw.githubusercontent.com/Sebabroardo/30segIA/main/videos/2026-12-30-saludos.mp4",
+    "titulo": "Saludos de Año Nuevo que no parecen copiados, con IA #shorts",
+    "texto": "¿Mandás el mismo saludo a todos? 🎆 Contale a la IA un recuerdo con cada persona y te escribe uno distinto para cada una.\n\nPrompt para copiar 👇\n“Escribime un saludo de Año Nuevo de 2 líneas para cada persona, cálido y sin frases hechas: [nombre]: [algo que vivimos este año]. [nombre]: [algo que vivimos este año].”\n\nFunciona con ChatGPT, Claude o Gemini. Guardalo para mañana a la noche 📌\n\nSeguime: un truco de IA por día.\n\nVoz generada con IA.\n\n#inteligenciaartificial #trucosdeia #chatgpt #feliz2027 #ia",
+    "instagram": false
+  },
+  {
+    "id": "2026-12-31-historia-huracan",
+    "fecha": "2026-12-31T12:00:00-03:00",
+    "video": "https://raw.githubusercontent.com/Sebabroardo/30segIA/main/videos/2026-12-31-historia-huracan.mp4",
+    "titulo": "Una IA vio venir un huracán 9 días antes #shorts",
+    "texto": "En 2023, la IA GraphCast anticipó nueve días antes que el huracán Lee iba a tocar tierra en Nueva Escocia. ⛈️ Los pronósticos tradicionales lo definieron unos seis días antes, según Google DeepMind. Ante una alerta, seguí siempre el servicio meteorológico oficial.\n\nPrompt para copiar 👇\n\"Viajo a [lugar] en [mes]. Contame qué clima suele hacer, qué riesgos hay en esa época y qué me conviene llevar.\"\n\nFunciona con ChatGPT, Claude o Gemini. Guardalo para tus vacaciones 📌\n\nFuente: Google DeepMind.\n\nSeguime: un truco de IA por día.\n\nVoz generada con IA.\n\n#inteligenciaartificial #historiasreales #chatgpt #ia #clima",
+    "instagram": false
+  },
+  {
+    "id": "2026-12-31-trivia",
+    "fecha": "2026-12-31T19:00:00-03:00",
+    "video": "https://raw.githubusercontent.com/Sebabroardo/30segIA/main/videos/2026-12-31-trivia.mp4",
+    "titulo": "Un juego para esperar las 12: la IA te arma la trivia familiar #shorts",
+    "texto": "¿Falta mucho para las 12? 🕛 Contale a la IA quiénes están y alguna anécdota, y te arma una trivia de la familia. El que pierde, lava los platos.\n\nPrompt para copiar 👇\n“Armá una trivia de 10 preguntas divertidas sobre mi familia, con 3 opciones y la respuesta aparte. Usá solo estos datos: [nombre]: [anécdota]. [nombre]: [anécdota].”\n\nFunciona con ChatGPT, Claude o Gemini. Guardalo para la sobremesa 📌\n\nSeguime: un truco de IA por día.\n\nVoz generada con IA.\n\n#inteligenciaartificial #trucosdeia #chatgpt #findeaño #ia",
+    "instagram": false
+  },
+  {
+    "id": "2027-01-01-historia-voz",
+    "fecha": "2027-01-01T12:00:00-03:00",
+    "video": "https://raw.githubusercontent.com/Sebabroardo/30segIA/main/videos/2027-01-01-historia-voz.mp4",
+    "titulo": "Volvió a hablar después de 18 años gracias a la IA #shorts",
+    "texto": "Ann perdió el habla por un ACV. Dieciocho años después, un implante cerebral y una IA le devolvieron la voz en un laboratorio. 🎙️ Todavía es un experimento.\n\nPrompt para copiar 👇\n\"Un familiar no puede hablar por un tiempo. Armame un tablero para imprimir con 20 frases cortas que pueda señalar, ordenadas por tema.\"\n\nFunciona con ChatGPT, Claude o Gemini. Guardalo y pasáselo a quien lo necesite 📌\n\nFuente: Universidad de California en San Francisco, UCSF (2023).\n\nSeguime: un truco de IA por día.\n\nVoz generada con IA.\n\n#inteligenciaartificial #historiasreales #chatgpt #ia #ciencia",
+    "instagram": false
+  },
+  {
+    "id": "2027-01-01-sobras",
+    "fecha": "2027-01-01T19:00:00-03:00",
+    "video": "https://raw.githubusercontent.com/Sebabroardo/30segIA/main/videos/2027-01-01-sobras.mp4",
+    "titulo": "Sacale una foto a las sobras y la IA te dice qué cocinar #shorts",
+    "texto": "¿Te sobró comida de anoche? 🍗 Sacale una foto y la IA te da tres platos nuevos. Ojo: lo que quedó horas afuera de la heladera, mejor tiralo.\n\nPrompt para copiar 👇\n“Estas son las sobras de anoche. Dame 3 platos distintos y fáciles para usarlas, decime qué conviene comer primero y qué puedo frizar.”\n\nFunciona con ChatGPT, Claude o Gemini. Guardalo para la próxima juntada 📌\n\nSeguime: un truco de IA por día.\n\nVoz generada con IA.\n\n#inteligenciaartificial #trucosdeia #chatgpt #recetasfaciles #ia",
+    "instagram": false
+  },
+  {
+    "id": "2027-01-02-historia-nobel",
+    "fecha": "2027-01-02T12:00:00-03:00",
+    "video": "https://raw.githubusercontent.com/Sebabroardo/30segIA/main/videos/2027-01-02-historia-nobel.mp4",
+    "titulo": "Esta IA terminó en un Nobel #shorts",
+    "texto": "AlphaFold predijo la forma de unos 200 millones de proteínas, y sus creadores compartieron el Nobel de Química 2024. 🏅 ¿No entendés un tema difícil? Pedile esto a la IA.\n\nPrompt para copiar 👇\n\"Explicame [tema] como si tuviera 10 años, con un ejemplo de la vida diaria y sin palabras técnicas. Después haceme 3 preguntas para ver si lo entendí.\"\n\nFunciona con ChatGPT, Claude o Gemini. Guardalo para cuando no entiendas algo 📌\n\nFuente: Wikipedia, artículo AlphaFold.\n\nSeguime: un truco de IA por día.\n\nVoz generada con IA.\n\n#inteligenciaartificial #historiasreales #chatgpt #ia #ciencia",
+    "instagram": false
+  },
+  {
+    "id": "2027-01-02-valija",
+    "fecha": "2027-01-02T19:00:00-03:00",
+    "video": "https://raw.githubusercontent.com/Sebabroardo/30segIA/main/videos/2027-01-02-valija.mp4",
+    "titulo": "Armá la valija sin olvidarte nada: la IA te hace la lista #shorts",
+    "texto": "¿Siempre te olvidás algo? 🧳 Decile a la IA a dónde vas, cuántos días y con quién, y te arma la lista completa.\n\nPrompt para copiar 👇\n“Me voy a [lugar] del [fecha] al [fecha] con [quiénes]. Armame la lista de la valija sin cosas de más, separada por persona, y aparte lo que tengo que guardar a último momento.”\n\nFunciona con ChatGPT, Claude o Gemini. Guardalo para tus vacaciones 📌\n\nSeguime: un truco de IA por día.\n\nVoz generada con IA.\n\n#inteligenciaartificial #trucosdeia #chatgpt #vacaciones #ia",
+    "instagram": false
+  },
+  {
+    "id": "2027-01-03-historia-mamografias",
+    "fecha": "2027-01-03T12:00:00-03:00",
+    "video": "https://raw.githubusercontent.com/Sebabroardo/30segIA/main/videos/2027-01-03-historia-mamografias.mp4",
+    "titulo": "La IA que ayuda a encontrar más cánceres #shorts",
+    "texto": "En un estudio sueco, con ayuda de una IA se detectaron 29% más cánceres de mama. 🎗️ La IA no reemplaza al médico ni al control: hacete el tuyo.\n\nPrompt para copiar 👇\n\"Explicame este informe médico en palabras simples y armame 3 preguntas para mi médico. No me des un diagnóstico.\"\n\nFunciona con ChatGPT, Claude o Gemini. Tapá tus datos personales antes de subirlo y guardalo 📌\n\nFuente: Universidad de Lund, estudio MASAI, The Lancet (2026).\n\nSeguime: un truco de IA por día.\n\nVoz generada con IA.\n\n#inteligenciaartificial #historiasreales #chatgpt #ia #salud",
+    "instagram": false
+  },
+  {
+    "id": "2027-01-03-planta",
+    "fecha": "2027-01-03T19:00:00-03:00",
+    "video": "https://raw.githubusercontent.com/Sebabroardo/30segIA/main/videos/2027-01-03-planta.mp4",
+    "titulo": "Sacale una foto a tu planta y la IA te dice qué le pasa #shorts",
+    "texto": "¿Se te está muriendo la planta? 🪴 Sacale dos fotos, contale a la IA cómo la cuidás y te dice qué puede tener y qué probar primero.\n\nPrompt para copiar 👇\n“Esta es mi planta. La riego cada [días] y le da [cuánto] sol. Decime qué planta es, qué es lo más probable que le pase y qué cambio pruebo primero.”\n\nFunciona con ChatGPT, Claude o Gemini. Guardalo para cuando se ponga amarilla 📌\n\nSeguime: un truco de IA por día.\n\nVoz generada con IA.\n\n#inteligenciaartificial #trucosdeia #chatgpt #plantas #ia",
     "instagram": false
   }
 ]
