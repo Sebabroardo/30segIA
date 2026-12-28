@@ -1,0 +1,44 @@
+{
+ "file": "2027-01-07-historia-huellas.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "HISTORIA REAL",
+   "emoji": "🥛",
+   "title": "Tocá 2 vasos con 2 dedos distintos",
+   "sub": "¿Se nota que sos vos? 🕵️",
+   "narr": "Tocá un vaso con el pulgar y otro con el índice."
+  },
+  {
+   "type": "text",
+   "emoji": "🕵️",
+   "text": "¿Las dos huellas son tuyas?",
+   "narr": "¿Se puede saber que las dos huellas son tuyas? Siempre se dijo que no."
+  },
+  {
+   "type": "text",
+   "emoji": "🤖",
+   "text": "60.000 huellas, de a pares",
+   "narr": "Un estudiante universitario le mostró a una IA sesenta mil huellas, de a pares."
+  },
+  {
+   "type": "text",
+   "emoji": "❌",
+   "text": "Le rechazaron el estudio",
+   "narr": "Una revista lo rechazó: todos saben que cada huella es única."
+  },
+  {
+   "type": "cards",
+   "title": "Tus dedos se parecen",
+   "items": [
+    "🎯 77% de acierto",
+    "🔍 La clave: el centro"
+   ],
+   "narr": "Pero la IA miró el centro, los remolinos. Y con un solo par acertó el setenta y siete por ciento: tus dedos se parecen."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

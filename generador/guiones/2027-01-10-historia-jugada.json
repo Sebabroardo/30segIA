@@ -1,0 +1,44 @@
+{
+ "file": "2027-01-10-historia-jugada.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "HISTORIA REAL",
+   "emoji": "😳",
+   "title": "¿La máquina se equivocó?",
+   "sub": "Jugada rara 🎲",
+   "narr": "Una máquina hizo una jugada tan rara, que el comentarista revisó si era un error."
+  },
+  {
+   "type": "text",
+   "emoji": "⚫",
+   "text": "Un campeón contra una IA",
+   "narr": "Era dos mil dieciséis: una IA contra un campeón de Go, un juego de mesa."
+  },
+  {
+   "type": "text",
+   "emoji": "🎲",
+   "text": "1 en 10.000",
+   "narr": "La chance de que una persona jugara eso era una en diez mil."
+  },
+  {
+   "type": "text",
+   "emoji": "🤯",
+   "text": "No era un error",
+   "narr": "¿Era un error? No. Con esa jugada ganó la partida."
+  },
+  {
+   "type": "cards",
+   "title": "Pero el humano le devolvió otra igual 💪",
+   "items": [
+    "🤖 IA: 4",
+    "🧑 Humano: 1"
+   ],
+   "narr": "Pero dos partidas después, el campeón hizo otra de una en diez mil. Y le ganó."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

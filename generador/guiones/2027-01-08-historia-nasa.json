@@ -1,0 +1,41 @@
+{
+ "file": "2027-01-08-historia-nasa.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "HISTORIA REAL",
+   "emoji": "📂",
+   "title": "Un estudiante revisó un archivo de la NASA",
+   "sub": "¿Qué encontró? 👀",
+   "narr": "Un estudiante de secundaria se puso a revisar un archivo de la nasa."
+  },
+  {
+   "type": "text",
+   "emoji": "😵",
+   "text": "200.000.000.000 de registros",
+   "narr": "Tenía unos doscientos mil millones de registros. A mano, imposible."
+  },
+  {
+   "type": "text",
+   "emoji": "🧑‍💻",
+   "text": "Armó su propia IA",
+   "narr": "Así que armó una IA que buscara puntos del cielo que cambian de brillo."
+  },
+  {
+   "type": "text",
+   "emoji": "🏆",
+   "text": "Premio: USD 250.000",
+   "narr": "A los dieciocho años le dieron doscientos cincuenta mil dólares de premio."
+  },
+  {
+   "type": "text",
+   "emoji": "🌌",
+   "text": "1.500.000 posibles objetos nuevos",
+   "narr": "¿Qué encontró? Un millón y medio de posibles objetos nuevos en el espacio."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "file": "2027-01-04-historia-rembrandt.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "HISTORIA REAL",
+   "emoji": "✂️",
+   "title": "A este Rembrandt le cortaron los bordes",
+   "sub": "Los cuatro 😱",
+   "narr": "Agarraron un cuadro de Rembrandt y le cortaron los cuatro bordes."
+  },
+  {
+   "type": "text",
+   "emoji": "🤦",
+   "text": "No entraba en la pared",
+   "narr": "Fue en mil setecientos quince: no entraba en la pared. Y los pedazos nunca aparecieron."
+  },
+  {
+   "type": "text",
+   "emoji": "🖼️",
+   "text": "Quedaba una copia chiquita",
+   "narr": "Pero quedaba una copia chiquita, pintada cuando todavía estaba entero."
+  },
+  {
+   "type": "text",
+   "emoji": "🎨",
+   "text": "Una IA aprendió a pintar como él",
+   "narr": "Una IA aprendió el estilo de Rembrandt y, con esa copia de guía, completó lo que faltaba."
+  },
+  {
+   "type": "cards",
+   "title": "3 personajes más 👀",
+   "items": [
+    "🧔 Dos milicianos",
+    "👦 Un nene"
+   ],
+   "narr": "¿Qué había en los bordes? Tres personajes más. Y uno era un nene."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

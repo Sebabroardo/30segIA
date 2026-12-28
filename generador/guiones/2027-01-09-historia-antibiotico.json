@@ -1,0 +1,44 @@
+{
+ "file": "2027-01-09-historia-antibiotico.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "HISTORIA REAL",
+   "emoji": "🔎",
+   "title": "Buscá 1 entre 6.680",
+   "sub": "La que frena a una superbacteria 🦠",
+   "narr": "Buscá una sola sustancia entre casi siete mil: la que frena a una superbacteria."
+  },
+  {
+   "type": "text",
+   "emoji": "🦠",
+   "text": "Resiste a muchos antibióticos",
+   "narr": "Es una bacteria que resiste a muchos antibióticos. ¿Por dónde empezás?"
+  },
+  {
+   "type": "text",
+   "emoji": "⏱️",
+   "text": "Menos de 2 horas",
+   "narr": "Una IA entrenada con otras siete mil quinientas revisó la lista en menos de dos horas."
+  },
+  {
+   "type": "text",
+   "emoji": "🧪",
+   "text": "Probaron 240 en el laboratorio",
+   "narr": "Los científicos probaron doscientas cuarenta, y una resultó muy potente."
+  },
+  {
+   "type": "cards",
+   "title": "La habían estudiado para la diabetes 😮",
+   "items": [
+    "🐭 Funcionó en ratones",
+    "⏳ Falta en personas"
+   ],
+   "narr": "¿Cuál era? Una que habían estudiado para la diabetes. Funcionó en ratones; en personas, todavía falta."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

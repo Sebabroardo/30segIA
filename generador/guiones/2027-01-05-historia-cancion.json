@@ -1,0 +1,44 @@
+{
+ "file": "2027-01-05-historia-cancion.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "HISTORIA REAL",
+   "emoji": "🎹",
+   "title": "Un piano no los dejó terminar su canción",
+   "sub": "Durante décadas ⏳",
+   "narr": "Tres amigos quisieron terminar una canción, y un piano no los dejó."
+  },
+  {
+   "type": "text",
+   "emoji": "📼",
+   "text": "La había grabado el cuarto amigo",
+   "narr": "La había grabado el cuarto, en su casa, antes de morir."
+  },
+  {
+   "type": "text",
+   "emoji": "😩",
+   "text": "Voz y piano, pegados",
+   "narr": "En los noventa lo intentaron, pero no había forma de separar la voz del piano."
+  },
+  {
+   "type": "text",
+   "emoji": "🎙️",
+   "text": "Una IA los separó",
+   "narr": "Décadas después, una IA lo logró. Y los dos que quedaban pudieron terminarla."
+  },
+  {
+   "type": "cards",
+   "title": "Los Beatles 🎸",
+   "items": [
+    "🎤 La voz de John Lennon",
+    "🏆 Grammy 2025"
+   ],
+   "narr": "¿Los amigos? Los Bítels. La voz era la de Yon Lénon, y la canción ganó un Grami."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}

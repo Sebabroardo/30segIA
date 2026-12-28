@@ -1,0 +1,41 @@
+{
+ "file": "2027-01-06-historia-elefantes.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "pill": "HISTORIA REAL",
+   "emoji": "🔊",
+   "title": "Le pasaron una grabación a un elefante",
+   "sub": "Y contestó 🐘",
+   "narr": "Pusieron un parlante en la sabana, y un elefante se acercó a contestar."
+  },
+  {
+   "type": "text",
+   "emoji": "🤔",
+   "text": "Con otras, reaccionaba menos",
+   "narr": "Con otras grabaciones de la misma voz reaccionaba menos. ¿Qué tenía esa?"
+  },
+  {
+   "type": "text",
+   "emoji": "🐘",
+   "text": "469 llamadas en Kenia",
+   "narr": "Los científicos juntaron cuatrocientas sesenta y nueve llamadas de elefantes salvajes."
+  },
+  {
+   "type": "text",
+   "emoji": "🤖",
+   "text": "Una IA buscó para quién era cada una",
+   "narr": "Una IA adivinó para quién era más de una de cada cuatro. Mucho mejor que al azar."
+  },
+  {
+   "type": "text",
+   "emoji": "😮",
+   "text": "Algo parecido a su nombre",
+   "narr": "¿Qué decía la grabación? Algo parecido a su nombre. Parece que los elefantes también se llaman."
+  },
+  {
+   "type": "outro",
+   "narr": "Seguime: un truco de IA por día."
+  }
+ ]
+}
